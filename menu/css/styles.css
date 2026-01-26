@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=Brygada+1918:ital,wght@0,400..700;1,400..700&family=Cinzel:wght@400..900&display=swap');
-
 *{
     margin: 0;
     padding: 0;
@@ -8,7 +7,7 @@
 }
 
 html{
-    height: 500vh;
+    height: 200vh;
 }
 
 .container{
@@ -20,12 +19,14 @@ html{
     display: flex;
     align-items: center;
     justify-content: space-between;
+    padding-left: 550px;
 }
 
 header{
     width: 100%;
     padding: 60px 4%;
     position: fixed;
+    justify-content: left;
     top: 0;
     left: 0;
     transition: .5s;
@@ -40,15 +41,14 @@ header.rolagem li{
     color: #733122;
 }
 
+
 header ul{
     list-style-type: none;
 }
 
 header ul li{
-    letter-spacing: 5px;
-    margin-left: 32px;
+    letter-spacing: 2px;
     font-size: 20px;
-    align-items: center;
     color: #fff;
     display: inline-block;
     margin:  0 40px;
@@ -60,16 +60,23 @@ header ul li a{
 }
 
 
+
+
 .banner{
     height: 100vh;
-    background-image: url(/ProjetoIntegrador-FrontEnd/menu/img/1000_F_125216987_MzPweYsHMFdQTdOqK6msEE3KYJGJbYRn.jpg);
+    background-image: url(/img/dd3ab564-7a78-47cb-ae91-16694e54bab7.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #fff;
+    color: #F2A25C;
+    font-size: 30px;
+    font-weight: bold;
+    padding-left: 1000px;
+    padding-right: 30px;
 }
 
 .banner h1{
